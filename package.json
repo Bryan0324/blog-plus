@@ -1,0 +1,14 @@
+{
+  "name": "blog-plus",
+  "version": "1.0.0",
+  "description": "add some feature to hydrooj blog",
+  "keywords": [
+    "hydrooj"
+  ],
+  "license": "MIT",
+  "author": "Bryan0324",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
